@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*
-# desafio1.py — Desafio 2: fazer um arquivo separado onde:
+# desafio3.py — Desafio 3: fazer um arquivo separado onde:
     # 1. Desafio 1: Copie o Passo 4 e expanda SIBIU à mão.
         # A fronteira ordenada deve ser: 
         # RIMNICU VILCEA (413), FAGARAS (415), TIMISOARA (447),

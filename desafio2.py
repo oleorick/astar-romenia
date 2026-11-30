@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*
-# desafio1.py — Desafio 2: fazer um arquivo separado onde:
+# desafio2.py — Desafio 2: fazer um arquivo separado onde:
     # 1. Desafio 1: Calcule o custo do caminho
     #    Arad → Timisoara → Lugoj → Mehadia → Drobeta → Craiova → Pitesti → Bucharest
     # 2. Desafio 2: Chame mostrar_g_h_f para esse mesmo caminho e descubra:
