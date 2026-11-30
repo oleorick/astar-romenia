@@ -7,7 +7,14 @@ from mapa import mapa_romenia, heuristica_bucareste
 
 # ----- PASSO 2: montar o NÓ inicial e a fronteira -----
 # Um NÓ é uma tupla com 4 posições: (f, g, cidade, caminho)
-#
+    # inicio = 'Arad' (la do mapa da romania)
+    # G = 0 - custo do caminho até agora
+    # H = 366 - a soma do km em linha reta ate BUCARESTE
+        # na posição INICIO, que é ARAD
+    #no_inicial = (G+H), G, INICIO, [inicio]
+        # NÓ_INICIAL vai guardar a soma de G+H, o que esta
+            # em H, o que esta em INICIO e criar uma LISTA
+            # para adicionar as mudanças de INICIO
 #
 # O que entendi: criar 4 variáveis e declarar:
 #   G = 0, H = 366 que tem na chave HEURISTICA_BURACESTE
