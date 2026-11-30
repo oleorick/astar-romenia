@@ -29,9 +29,9 @@ def mostrar_fronteira(fronteira):
 # ----- PASSO 3: função que expande um nó -----
 
 def expandir(no, explorados):
-    # Aqui vamos criar outra FUNÇÃO para expandir os NÓS e
-        # registrar por onde já passamos, usando IF
-        # que fala pro python comparar com SIM ou NÃO
+    # Aqui vamos criar outra FUNÇÃO para expandir os NÓS,
+        # consultar e pular com CONTINUE quem já está lá,
+        # usando IF que fala pro python comparar com SIM ou NÃO
     """Devolve a lista de nós filhos, pulando cidades já exploradas."""
     f_atual, g_atual, cidade_atual, caminho = no
     filhos = []
@@ -62,9 +62,15 @@ explorados = set()
             # de cada nó (o f). Assim, o nó mais promissor (menor f)
             # sempre vai para o começo da fila para o pop(0) tirar.
             # lista.sort() só funciona em listas e modifica a própria lista no lugar.
-        # sorted(explorados) - sorted(...) funciona em qualquer coleção
-            # (inclusive set), não muda o conjunto original e devolve
-            # uma lista nova ordenada.
+        #explorados.add(cidade): coloca o nome da cidade dentro do conjunto
+            # (set) explorados para registrar que ela já foi expandida.
+            # É o "equivalente" do .append() das listas, só que para
+            # conjuntos — e se a cidade já estiver lá, ele não duplica.
+        # sorted(explorados): como o set não tem ordem fixa, sorted()
+            # pega os itens dele e devolve uma lista nova em ordem
+            # alfabética, só para a impressão no print ficar organizada e fácil de ler.
+        # sorted(...) funciona em qualquer coleção (inclusive set),
+            # não muda o conjunto original e devolve uma lista nova ordenada.
         # fronteira = fronteira + expandir(no, explorados) — o + junta
             # a lista que já estava na fronteira com a lista de filhos
             # devolvida pela função expandir.)
