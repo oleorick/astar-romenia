@@ -1,4 +1,10 @@
 # -*- coding: utf-8 -*-
+# Faça em um arquivo separado (por exemplo desafio5.py)
+    # 1. Mude a ordenação para key=lambda no: heuristica_bucareste[no[2]] (só h).
+        # Você acabou de escrever a busca gulosa: o resultado vira 450 km. Depois desfaça.
+    # 2. Mova o teste de objetivo para dentro do for, logo depois de calcular
+        # novo_g: if vizinho == objetivo: return caminho + [vizinho], novo_g.
+        # O resultado vira 450 km. Explique por quê com a árvore da Fase 6
 
 # ----- PASSO 1: importar os dados -----
 from mapa import mapa_romenia, heuristica_bucareste
